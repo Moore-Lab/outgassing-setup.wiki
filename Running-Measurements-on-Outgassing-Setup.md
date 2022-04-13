@@ -1,0 +1,22 @@
+Data runs are automated using the script `OutgassingMaster.py` which depends on 4 additional scripts that are in charge of connecting to each individual instrument:
+
+`TempRead.py` measures the temperatures from the Omega thermoprobe.
+
+`PressureRead.py` measures the pressures from the Edwards pressure reader.
+
+`TEC.py` changes the temperature of the TEC heater and records the set temperatures.
+
+`RGAScan.py` runs the RGA scans, which measures the partial pressures of dilute gases in the vacuum chamber.
+
+
+`OutgassingMaster.py` runs all measurements simultaneously. After every RGA scan the temperatures and pressures are all recorded. The measurements from each script are saved in one h5 file.
+
+The script only requires the set temperatures for the heater and the time interval between changing each temperature, which are all provided via the command line:
+
+`python OutgassingMaster.py --temps 30 40 50 60 --time_interval 12`
+
+The temperatures should be in C and the time intervals in hours.
+
+There is an optional argument that can be added if the script is run when the chamber has remained closed. Adding 'close_chamber` to the command will start the TEC heater right away instead of waiting 12 hours (default) to start heating.
+
+`python OutgassingMaster.py --temps 30 40 50 60 --time_interval 12 --close_chamber`

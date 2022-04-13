@@ -8,6 +8,8 @@ Data runs are automated using the script `OutgassingMaster.py` which depends on 
 
 `RGAScan.py` runs the RGA scans, which measures the partial pressures of dilute gases in the vacuum chamber.
 
+More information about these scripts is outlined here: https://github.com/Moore-Lab/outgassing-setup/wiki/Individual-Instrument-Script-Tutorial
+
 
 `OutgassingMaster.py` runs all measurements simultaneously. After every RGA scan the temperatures and pressures are all recorded. The measurements from each script are saved in one h5 file.
 

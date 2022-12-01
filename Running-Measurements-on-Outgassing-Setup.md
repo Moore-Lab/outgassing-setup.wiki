@@ -15,10 +15,10 @@ More information about these scripts is outlined here: https://github.com/Moore-
 
 The script only requires the set temperatures for the heater and the time interval between changing each temperature, which are all provided via the command line:
 
-`python OutgassingMaster.py --temps 30 40 50 60 --time_interval 12`
+`python .\OutgassingMaster.py --initial_temp 30 --final_temp 60 --temp_increment 10 --time_interval 12`
 
-The temperatures should be in C and the time intervals in hours.
+The temperatures should be in C and the time interval in hours.
 
 There is an optional argument that can be added if the script is run when the chamber has remained closed. Adding 'close_chamber` to the command will start the TEC heater right away instead of waiting 12 hours (default) to start heating.
 
-`python OutgassingMaster.py --temps 30 40 50 60 --time_interval 12 --close_chamber`
+`python OutgassingMaster.py --initial_temp 30 --final_temp 60 --temp_increment 10 --time_interval 12 --close_chamber`

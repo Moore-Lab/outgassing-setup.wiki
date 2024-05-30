@@ -24,4 +24,4 @@ There is an optional argument that can be added if the script is run when the ch
 `python OutgassingMaster.py --initial_temp 30 --final_temp 60 --temp_increment 10 --time_interval 12 --close_chamber`
 
 If you want to do a linear temperature run instead of a step ramp up you can run this command:
-` python .\OutgassingMaster.py --initial_temp 30 --final_temp 60 --temp_increment 0.5 --time_interval 0.8 --close_chamber`
+` python .\OutgassingMaster.py --initial_temp 30 --final_temp 60 --temp_increment 0.5 --time_interval 0.8`

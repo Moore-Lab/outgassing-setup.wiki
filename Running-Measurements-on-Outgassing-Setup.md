@@ -13,9 +13,9 @@ More information about these scripts is outlined here: https://github.com/Moore-
 
 `OutgassingMaster.py` runs all measurements simultaneously. After every RGA scan the temperatures and pressures are all recorded. The measurements from each script are saved in one h5 file.
 
-The script only requires the set temperatures for the heater and the time interval between changing each temperature, which are all provided via the command line:
+The script only requires the set temperatures for the heater and the time interval between changing each temperature, where `--delay_time` allows you to set the amount of time the pump is on before turning on the TEC and beginning measurements, which are all provided via the command line:
 
-`python .\OutgassingMaster.py --initial_temp 30 --final_temp 60 --temp_increment 10 --time_interval 12`
+`python .\OutgassingMaster.py --initial_temp 30 --final_temp 60 --temp_increment 10 --time_interval 12 --delay_time 12`
 
 The temperatures should be in C and the time interval in hours.
 
